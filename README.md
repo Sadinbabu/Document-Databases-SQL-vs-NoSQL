@@ -50,5 +50,8 @@ Both team members contributed to the presentation structure, review and conclusi
 ## Editable presentation
 [Open the PowerPoint](presentation/A06_Document_Databases_Presentation.pptx)
 
+## Narration and GitHub guide
+[Open the narration and GitHub guide](documentation/A06_Narration_and_GitHub_Guide.docx)
+
 ## References
 See [sources/references.md](sources/references.md).
