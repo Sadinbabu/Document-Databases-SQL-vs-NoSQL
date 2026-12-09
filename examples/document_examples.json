@@ -1,0 +1,37 @@
+[
+  {
+    "_id": 101,
+    "type": "electronics",
+    "name": "Laptop",
+    "price": 899.99,
+    "specifications": {
+      "processor": "Example i5",
+      "memory_gb": 16,
+      "storage_gb": 512
+    },
+    "tags": ["computer", "portable", "work"]
+  },
+  {
+    "_id": 102,
+    "type": "clothing",
+    "name": "Winter Jacket",
+    "price": 79.50,
+    "specifications": {
+      "size": "M",
+      "material": "polyester",
+      "water_resistant": true
+    },
+    "available_sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "_id": 103,
+    "type": "books",
+    "name": "Database Fundamentals",
+    "price": 29.00,
+    "author": {
+      "name": "A. Example",
+      "country": "Example"
+    },
+    "tags": ["databases", "education"]
+  }
+]
