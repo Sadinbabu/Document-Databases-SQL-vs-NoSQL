@@ -9,11 +9,11 @@
 - Sadin Oomman Babu – Student ID 68904
 
 ## Project description
-This presentation introduces database fundamentals, explains relational databases and SQL, explores NoSQL database families, and focuses on document databases. Relational and document-oriented approaches are compared using a small online shop as a running example.
+In this presentation, we introduce database fundamentals, explain relational databases and SQL, explore NoSQL database families, and focus on document databases. We compare relational and document-oriented approaches using a small online shop as a running example.
 
 ## Contributions
-- **Thamanna Ziya Poomakoth (73814):** Slides 1–15, covering the introduction, database fundamentals, DBMS, relational model, tables and data types, keys, relationships, normalisation, SQL operations, SELECT queries, JOIN, GROUP BY and ACID transactions. Prepared the illustrative relational schema and SQL query examples.
-- **Sadin Oomman Babu (68904):** Slides 16–31, covering NoSQL concepts, NoSQL database families, document databases, collections, JSON documents, embedding and referencing, document queries, SQL vs NoSQL comparison, scaling and use cases. Prepared the JSON document examples.
+- **Thamanna Ziya Poomakoth (73814):** Presented slides 1–15, covering the introduction, database fundamentals, DBMS, relational model, tables and data types, keys, relationships, normalisation, SQL operations, SELECT queries, JOIN, GROUP BY and ACID transactions. Prepared the illustrative relational schema and SQL query examples.
+- **Sadin Oomman Babu (68904):** Presented slides 16–31, covering NoSQL concepts, NoSQL database families, document databases, collections, JSON documents, embedding and referencing, document queries, SQL vs NoSQL comparison, scaling and use cases. Prepared the JSON document examples.
 
 Both team members contributed to the presentation structure, review and conclusion.
 
@@ -45,13 +45,12 @@ Both team members contributed to the presentation structure, review and conclusi
 - `sources/` – references.
 
 ## Recording
-**YouTube recording:** https://youtu.be/6_1-5FgfTO4
+**YouTube recording:** [Watch the presentation](https://youtu.be/6_1-5FgfTO4)
 
-## Editable presentation
-[Open the PowerPoint](presentation/A06_Document_Databases_Presentation.pptx)
-
-## Narration and GitHub guide
-[Open the narration and GitHub guide](documentation/A06_Narration_and_GitHub_Guide.docx)
+## Presentation and documentation
+- **Editable PowerPoint presentation:** [A06_Document_Databases_Presentation new.pptx](presentation/A06_Document_Databases_Presentation.pptx)
+- **Narration and GitHub guide:** [A06_Narration_and_GitHub_Guide new.docx](documentation/A06_Narration_and_GitHub_Guide.docx)
+- **Documentation folder:** [Browse project documentation](documentation/)
 
 ## References
-See [sources/references.md](sources/references.md).
+See [`sources/references.md`](sources/references.md).
